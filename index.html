@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Movizum</title>
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:#0f172a;
+color:white;
+}
+
+/* HEADER */
+
+header{
+background:#020617;
+text-align:center;
+padding:30px;
+}
+
+header h1{
+font-size:50px;
+letter-spacing:4px;
+}
+
+/* MENU */
+
+nav{
+background:#1e293b;
+padding:15px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:20px;
+font-size:18px;
+cursor:pointer;
+text-decoration:none;
+}
+
+nav a:hover{
+color:#38bdf8;
+}
+
+/* CONTENIDO */
+
+.container{
+width:80%;
+margin:auto;
+padding:40px;
+}
+
+/* TARJETAS */
+
+.card{
+background:#1e293b;
+padding:25px;
+border-radius:10px;
+margin-bottom:25px;
+}
+
+/* FORMULARIO */
+
+input, textarea{
+width:100%;
+padding:10px;
+margin-top:10px;
+margin-bottom:20px;
+border:none;
+border-radius:5px;
+}
+
+button{
+background:#38bdf8;
+border:none;
+padding:12px;
+width:100%;
+border-radius:5px;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#020617;
+}
+
+/* SECCIONES */
+
+.seccion{
+display:none;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>MOVIZUM</h1>
+<p>Soluciones tecnológicas</p>
+</header>
+
+<nav>
+
+<a onclick="mostrar('inicio')">Inicio</a>
+<a onclick="mostrar('servicios')">Servicios</a>
+<a onclick="mostrar('contacto')">Contacto</a>
+
+</nav>
+
+<div class="container">
+
+<!-- INICIO -->
+
+<div id="inicio" class="seccion">
+
+<div class="card">
+<h2>Misión</h2>
+<p>Brindar soluciones tecnológicas en reparación de dispositivos electrónicos.</p>
+</div>
+
+<div class="card">
+<h2>Visión</h2>
+<p>Ser una empresa reconocida por la calidad y confianza en soporte tecnológico.</p>
+</div>
+
+<div class="card">
+<h2>Objetivo</h2>
+<p>Ofrecer servicios eficientes para celulares, laptops y computadoras.</p>
+</div>
+
+</div>
+
+<!-- SERVICIOS -->
+
+<div id="servicios" class="seccion">
+
+<div class="card">
+
+<h2>Servicios</h2>
+
+<ul>
+<li>Reparación de celulares</li>
+<li>Reparación de laptops</li>
+<li>Mantenimiento de computadoras</li>
+<li>Diagnóstico de dispositivos Android</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<!-- CONTACTO -->
+
+<div id="contacto" class="seccion">
+
+<div class="card">
+
+<h2>Contáctanos</h2>
+
+<form>
+
+<label>Nombre</label>
+<input type="text">
+
+<label>Apellido Paterno</label>
+<input type="text">
+
+<label>Apellido Materno</label>
+<input type="text">
+
+<label>Email</label>
+<input type="email">
+
+<label>Comentarios</label>
+<textarea rows="4"></textarea>
+
+<button>Enviar</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+© 2026 Movizum
+</footer>
+
+<script>
+
+function mostrar(seccion){
+
+document.getElementById("inicio").style.display="none";
+document.getElementById("servicios").style.display="none";
+document.getElementById("contacto").style.display="none";
+
+document.getElementById(seccion).style.display="block";
+
+}
+
+/* mostrar inicio al abrir */
+
+mostrar("inicio");
+
+</script>
+
+</body>
+</html>
